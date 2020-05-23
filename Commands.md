@@ -25,7 +25,7 @@
 **Usage:** `/aw <category> <name> <price> [EWeaponDestiny] [multiplier]`
 * price - should be non decimal, integer  
 * EWeaponDestiny: Both, Terrorists, CounterTerrorists (default: Both)
-* multiplier (default 1.0)
+* multiplier (default: 1.0)
 ***
 **Name:** removeweapon  
 **Description:** Removes weapon with given name from category    
