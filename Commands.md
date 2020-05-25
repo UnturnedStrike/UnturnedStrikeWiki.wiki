@@ -12,23 +12,13 @@
 **Description:** Creates a new region of last 2 nodes. It will fail if you didn't set two nodes before.    
 **Usage:** `/makeregion <name> <height>`    
 ***
-**Name:** addweaponcategory  
-**Description:** Adds a new weapon category, you may only have up to 6 weapon categories!   
-**Usage:** `/awc <name>`  
-***
-**Name:** removeweaponcategory  
-**Description:** Removes a weapon category (and all weapons in it!!!) with given name    
-**Usage:** `/rwc <name>`    
-***
 **Name:** addweapon  
-**Description:** Adds a new weapon to specified category    
-**Usage:** `/aw <category> <name> <price> [EWeaponDestiny] [multiplier]`
+**Description:** Adds items and (optional) gun in your inventory to WeaponsData    
+**Usage:** `/aw <price>`
 * _price_ - should be non decimal, integer  
-* _EWeaponDestiny:_ Both, Terrorists, CounterTerrorists (default: Both)
-* _multiplier_ (default: 1.0)
 ***
 **Name:** removeweapon  
-**Description:** Removes weapon with given name from category    
-**Usage:** `/rw <category> <name>`    
+**Description:** Removes weapon with specified ID  
+**Usage:** `/rw <ID>`    
 ***
 
