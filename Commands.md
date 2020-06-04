@@ -1,4 +1,4 @@
-## Admin Set Up Commands
+## Admin Commands
 **Name:** setspawn  
 **Description:** Adds a new player spawn in the caller's current position  
 **Usage:** `/setspawn <EPlayerSpawnType>`  
