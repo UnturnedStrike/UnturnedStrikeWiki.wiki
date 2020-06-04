@@ -6,8 +6,6 @@
 **Name:** buy  
 **Description:** Opens buy menu UI  
 **Usage:** `/b`
-***
-
 
 ## Admin Commands
 **Name:** setspawn  
@@ -30,6 +28,5 @@
 ***
 **Name:** removeweapon  
 **Description:** Removes weapon with specified ID  
-**Usage:** `/rw <ID>`    
-***
+**Usage:** `/rw <ID>` 
 
