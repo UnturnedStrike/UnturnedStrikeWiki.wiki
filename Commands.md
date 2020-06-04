@@ -1,3 +1,14 @@
+## Player Commands
+**Name:** team  
+**Description:** Opens teams UI  
+**Usage:** `/team`
+***
+**Name:** buy  
+**Description:** Opens buy menu UI  
+**Usage:** `/b`
+***
+
+
 ## Admin Commands
 **Name:** setspawn  
 **Description:** Adds a new player spawn in the caller's current position  
