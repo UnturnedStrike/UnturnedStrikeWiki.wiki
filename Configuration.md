@@ -30,3 +30,16 @@ BombBeepEffectId | ID of bomb beep sound effect | ushort
 BombBeepEffectRadius | Radius of bomb beep sound effect | float
 BalanceEffectId | ID of Balance Effect UI (Money balance) | ushort
 BuyMenuEffectId | ID of BuyMenu Effect UI (Weapons shop) | ushort
+MoneyStart | Starting money balance | int
+MoneyLimit | Maximum money balance | int
+MoneyRewardKill | Money reward for killing player | int
+MoneyRewardWin | Money reward for winning round | int
+MoneyRewardLose | Money reward for losing round | int
+MoneyRewardBomb | Money reward for planting the bomb | int
+MoneyRewardDefuse | Money reward for defusing the bomb | int
+KillScore | Score points for killing player | byte
+BombPlantScore | Score points for planting the bomb | byte
+BombDefuseScore | Score points for defusing the bomb | byte
+MVPScore | Score points for MVP | byte
+LeaderboardEffectId | ID of Leaderboard Effect UI (players, stats and scores) | ushort
+GameWinEffectId | ID of Game Win Effect UI (Team win, draw or surrender) | ushort
