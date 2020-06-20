@@ -6,6 +6,14 @@
 **Name:** buy  
 **Description:** Opens buy menu UI  
 **Usage:** `/b`
+***
+**Name:** changeteam  
+**Description:** Changes player's team to opposite one  
+**Usage:** `/changeteam`
+***
+ **Name:** teams  
+**Description:** Displays available teams and current team members  
+**Usage:** `/teams`
 
 ## Admin Commands
 **Name:** setspawn  
