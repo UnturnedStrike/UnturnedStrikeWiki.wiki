@@ -12,3 +12,6 @@ CounterTerroristColor | The color of Counter Terrorist players' chat messages | 
 MaxTeamMembers | Maximum amount of members of one team | int
 MinTeamMembers | Minimum amount of members in each team to start the game | int
 MaxTeamMemebersDifference | Maximum difference between team members allowed | int
+GameStartDelay | Seconds countdown before the game starts (after teams are balanced) | int
+GameWaitingWarnRateSeconds | The seconds rate for GameWaitingWarn message being send | int
+NewRoundStartDelay | 
