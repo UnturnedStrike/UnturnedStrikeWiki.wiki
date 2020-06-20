@@ -43,3 +43,8 @@ BombDefuseScore | Score points for defusing the bomb | byte
 MVPScore | Score points for MVP | byte
 LeaderboardEffectId | ID of Leaderboard Effect UI (players, stats and scores) | ushort
 GameWinEffectId | ID of Game Win Effect UI (Team win, draw or surrender) | ushort
+RoundTickEffectId | ID of tick sound effect (on countdowns) | ushort
+BonusVIPMoney | Bonus money received team members that have VIP in their team | int
+ChatVIPColor | The chat color of VIP players | string
+MaxGrenadesCount | Maximum amount of grenades allowed to have | int
+WeaponCategories | Categories of weapons for buy menu (max x5 + x1 VIP) | string[]
