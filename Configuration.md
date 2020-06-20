@@ -16,4 +16,17 @@ GameStartDelay | Seconds countdown before the game starts (after teams are balan
 GameWaitingWarnRateSeconds | The seconds rate for GameWaitingWarn message being send | int
 NewRoundStartDelay | The seconds delay for a new round to start | int
 NewGameStartDelay | The seconds delay for a new game to start | int
-RoundsEffectId | 
+RoundsEffectId | ID of Rounds Effect UI (Score and Alive) | ushort
+WinEffectId | ID of Win Effect UI (Team and MVP) | ushort
+BombTime | Bomb time seconds before detonating | int
+BombDamage | Bomb damage | int
+BombDamageRadius | Radius of bomb dealing damage | int
+BombItemId | ID of bomb item | ushort
+BombExplodeEffectId | Bomb explosion effect Id | ushort
+BombExplodeEffectRadius | Radius of bomb explode effect  | float
+BombPlantedEffectId | ID of bomb has been planted sound effect | ushort
+BombDefusedEffectId | ID of bomb has been defused sound effect | ushort
+BombBeepEffectId | ID of bomb beep sound effect | ushort
+BombBeepEffectRadius | Radius of bomb beep sound effect | float
+BalanceEffectId | ID of Balance Effect UI (Money balance) | ushort
+BuyMenuEffectId | ID of BuyMenu Effect UI (Weapons shop) | ushort
